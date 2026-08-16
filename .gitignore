@@ -1,0 +1,9 @@
+node_modules/
+.env
+npm-debug.log*
+
+# Keep the uploads folder structure but not user-uploaded content
+uploads/avatars/*
+uploads/posts/*
+!uploads/avatars/.gitkeep
+!uploads/posts/.gitkeep
